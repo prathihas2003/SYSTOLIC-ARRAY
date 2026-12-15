@@ -33,7 +33,6 @@ Synthesizable Verilog RTL, Xilinx Vivado MicroBlaze SoC integration, and Python-
 
 
 
-## Repository Structure
 
 ## Repository Structure
 
@@ -45,3 +44,23 @@ SYSTOLIC-ARRAY/
 ├── run.py                        # CocoTB / pyUVM testbench & NumPy golden reference comparison
 ├── CITATION.cff                  # Citation metadata for this repository
 └── README.md                     # Project overview and setup instructions
+
+Running the Python Verification Suite
+Prerequisites
+Icarus Verilog (iverilog / vvp)
+
+Python 3.9+ with cocotb, pyuvm, and numpy
+
+GTKWave (optional, for viewing .vcd waveforms)
+
+Bash
+
+# 1. Clone the repository
+git clone [https://github.com/prathihas2003/SYSTOLIC-ARRAY.git](https://github.com/prathihas2003/SYSTOLIC-ARRAY.git)
+cd SYSTOLIC-ARRAY
+
+# 2. Install Python verification dependencies
+pip install cocotb pyuvm numpy
+
+# 3. Run CocoTB + pyUVM co-simulation against the NumPy golden model
+python run.py
