@@ -43,6 +43,7 @@ SYSTOLIC-ARRAY/
 ├── INT8_Systolic_AI_AXI_Wrapper.v # AMBA AXI4-Lite slave interface & control/status registers
 ├── run.py                        # CocoTB / pyUVM testbench & NumPy golden reference comparison
 ├── CITATION.cff                  # Citation metadata for this repository
+├── LICENSE                       # Open-source license
 └── README.md                     # Project overview and setup instructions
 
 Running the Python Verification Suite
@@ -56,7 +57,7 @@ GTKWave (optional, for viewing .vcd waveforms)
 Bash
 
 # 1. Clone the repository
-git clone [https://github.com/prathihas2003/SYSTOLIC-ARRAY.git](https://github.com/prathihas2003/SYSTOLIC-ARRAY.git)
+git clone https://github.com/prathihas2003/SYSTOLIC-ARRAY.git
 cd SYSTOLIC-ARRAY
 
 # 2. Install Python verification dependencies
