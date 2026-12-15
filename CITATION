@@ -1,0 +1,6 @@
+@misc{prathihas2026systolic,
+  author       = {Gottimukkula Prathihas},
+  title        = {Design, SoC Integration, and Python-Based Verification of a Low-Power INT8 Systolic AI Accelerator},
+  year         = {2026},
+  howpublished = {\url{[https://github.com/prathihas2003/SYSTOLIC-ARRAY](https://github.com/prathihas2003/SYSTOLIC-ARRAY)}}
+}
