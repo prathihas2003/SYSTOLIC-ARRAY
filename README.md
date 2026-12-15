@@ -35,11 +35,13 @@ Synthesizable Verilog RTL, Xilinx Vivado MicroBlaze SoC integration, and Python-
 
 ## Repository Structure
 
+## Repository Structure
+
 ```text
 SYSTOLIC-ARRAY/
-├── rtl/                  # Synthesizable Verilog modules (PE, 3x3 array, FSM, AXI4-Lite wrapper)
-├── tb/                   # CocoTB & pyUVM testbench, drivers, monitors, and NumPy scoreboard
-├── vivado/               # Vivado IP Integrator block design scripts & constraints (.xdc)
-├── docs/                 # Architecture diagrams, timing waveforms, and synthesis reports
-├── Makefile              # Simulation build & run target for Icarus Verilog + CocoTB
-└── README.md
+├── processing_element.v          # Single INT8 MAC processing element with dynamic zero-operand gating
+├── systolic_array_3x3.v          # 3x3 weight-stationary systolic array compute core
+├── INT8_Systolic_AI_AXI_Wrapper.v # AMBA AXI4-Lite slave interface & control/status registers
+├── run.py                        # CocoTB / pyUVM testbench & NumPy golden reference comparison
+├── CITATION.cff                  # Citation metadata for this repository
+└── README.md                     # Project overview and setup instructions
