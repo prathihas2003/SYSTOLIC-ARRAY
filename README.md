@@ -3,7 +3,7 @@
 Synthesizable Verilog RTL, Xilinx Vivado MicroBlaze SoC integration, and Python-based verification (`CocoTB` + `pyUVM`) for a low-power **3×3 INT8 Weight-Stationary Systolic Array AI Accelerator** targeting AMD Xilinx Artix-7 FPGAs.
 
 > **Associated Publication:**  
-> P. Gottimukkula and P. R. Mudimela, *"Design, SoC Integration, and Python-Based Verification of a Low-Power INT8 Systolic AI Accelerator,"* Department of Electrical, Electronics and Communication Engineering, GITAM Deemed to be University, Hyderabad Campus, India, 2026.
+> Prathihas Gottimukkula and P. R. Mudimela, *"Design, SoC Integration, and Python-Based Verification of a Low-Power INT8 Systolic AI Accelerator,"* Department of Electrical, Electronics and Communication Engineering, GITAM Deemed to be University, Hyderabad Campus, India, 2026.
 
 ---
 
